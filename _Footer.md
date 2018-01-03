@@ -1,9 +1,10 @@
 ---- 
 ### Pstack utility for troubleshooting processes on Linux: 
 ----
-pstack - print stack trace of running processes
+#### pstack - print stack trace of running processes
 
-pstack dumps a stack trace for a process, given the pid of that process. If the process named is part of a thread group, then all the threads inthe group are traced. See the man page for more information.
+
+[[pstack dumps a stack trace for a process, given the pid of that process. If the process named is part of a thread group, then all the threads inthe group are traced. See the man page for more information]]
 
 This program was inspired by the 'pstack' program available on Solaris.
 Supported Platforms
@@ -14,16 +15,15 @@ Features
     symbolic address dumping
     thread group support
 
-Build, install, uninstall
+    `Build, install, uninstall`
 
-make
-make install
-make uninstall
+     `make`
+     `make install`
+     `make uninstall`
 
 Note: you must be root to [un]install. pstack will run fine from any directory, install just puts the binary and man page in 'normal' places (/usr/local/...)
 
 USAGE:
-
-pstack pid [...]
+`pstack pid [...]`
 
 See the man page for more details.
